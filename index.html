@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry & Love ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    max-width:600px;
+}
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+/* Hidden sections */
+#letter, #photo{
+    display:none;
+    margin-top:20px;
+}
+
+/* Letter box */
+.letter-box{
+    background:#fff5f7;
+    padding:20px;
+    border-radius:15px;
+    font-size:18px;
+    color:#ff4d6d;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Image */
+img{
+    width:300px;
+    border-radius:15px;
+    margin-top:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>❤️ A Message For You ❤️</h1>
+
+    <button onclick="stepOne()" id="btn">Click Here</button>
+
+    <!-- LETTER -->
+    <div id="letter">
+        <div class="letter-box">
+            💌 I’m really sorry for everything.<br><br>
+            I know words are not enough, but I truly want to change myself for you.<br><br>
+            Please forgive me ❤️
+        </div>
+
+        <button onclick="stepTwo()">Click Here Again</button>
+    </div>
+
+    <!-- PHOTO -->
+    <div id="photo">
+        <img src="our-picture.jpg" alt="Us">
+        <h3>Forever You & Me ❤️</h3>
+    </div>
+
+</div>
+
+<script>
+function stepOne(){
+    document.getElementById("letter").style.display = "block";
+    document.getElementById("btn").style.display = "none";
+}
+
+function stepTwo(){
+    document.getElementById("photo").style.display = "block";
+}
+</script>
+
+</body>
+</html>
